@@ -5,7 +5,7 @@
 **Orientação:** Eduardo Soares Ogasawara, D.Sc. (Orientador) e Laís Baroni Villet, D.Sc. (Coorientadora)  
 **Semestre de Defesa:** 2025.2
 
-[PDF do TCC](TCC_Ricardo_pos_defesa.pdf)
+[PDF do TCC](https://github.com/EIC-BCC/25_2-Tecnicas-de-Filtragem-Anomalia-Series-Temporais/blob/main/TCC_Ricardo_com_ficha_catolografica_termo_divulgacao.pdf)
 
 
 ## TL;DR
